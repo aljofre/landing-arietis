@@ -1,0 +1,157 @@
+---
+// src/layouts/Layout.astro
+interface Props {
+	title?: string;
+	description?: string;
+	canonicalPath?: string;
+}
+
+const {
+	title = 'Smart Geotecnia | Suite de Terreno y Gabinete — Arietis Software',
+	description = 'Suite profesional 100% offline para ingeniería geotécnica, geología, mecánica de suelos y geofísica en Latinoamérica. Cartografía oficial en 6 países e informes Excel institucionales.',
+	canonicalPath = '/',
+} = Astro.props;
+
+const siteUrl = 'https://arietisgeo.cl';
+const canonicalUrl = new URL(canonicalPath, siteUrl).toString();
+const ogImageUrl = `${siteUrl}/logo.png`;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<meta name="author" content="Arietis Software" />
+		<meta name="theme-color" content="#111827" />
+		<link rel="canonical" href={canonicalUrl} />
+
+		<!-- Favicon -->
+		<link rel="icon" type="image/png" href="/logo.png" />
+		<link rel="apple-touch-icon" href="/logo.png" />
+
+		<!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Arietis Software" />
+		<meta property="og:locale" content="es_LA" />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={ogImageUrl} />
+		<meta property="og:image:alt" content="Logotipo de Smart Geotecnia por Arietis Software" />
+
+		<!-- Twitter / X Card (formato compacto para icono cuadrado) -->
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={ogImageUrl} />
+
+		<!-- Tipografía Inter -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--primary-color: #f59e0b;
+		--primary-hover: #d97706;
+		--primary-soft: #fffbeb;
+		--bg-dark: #111827;
+		--bg-dark-card: #1f2937;
+		--bg-light: #f9fafb;
+		--surface: #ffffff;
+		--text-main: #111827;
+		--text-secondary: #374151;
+		--text-muted: #6b7280;
+		--card-border: #e5e7eb;
+		--dark-border: rgba(255, 255, 255, 0.1);
+		--max-width: 1120px;
+	}
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body {
+		font-family: 'Inter', system-ui, -apple-system, sans-serif;
+		margin: 0;
+		padding: 0;
+		background-color: var(--bg-light);
+		color: var(--text-main);
+		line-height: 1.6;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	img,
+	svg {
+		display: block;
+		max-width: 100%;
+	}
+
+	a {
+		color: inherit;
+	}
+
+	a:focus-visible,
+	button:focus-visible {
+		outline: 2px solid var(--primary-color);
+		outline-offset: 3px;
+	}
+
+	.container {
+		width: 100%;
+		max-width: var(--max-width);
+		margin: 0 auto;
+		padding: 0 24px;
+	}
+
+	.section-eyebrow {
+		display: inline-block;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--primary-hover);
+		margin-bottom: 10px;
+	}
+
+	.section-header {
+		text-align: center;
+		max-width: 740px;
+		margin: 0 auto 52px;
+	}
+
+	.section-header h2 {
+		margin: 0 0 14px;
+		font-size: clamp(1.75rem, 3vw, 2.35rem);
+		font-weight: 800;
+		letter-spacing: -0.025em;
+		line-height: 1.2;
+		color: var(--text-main);
+		text-wrap: balance;
+	}
+
+	.section-header p {
+		margin: 0;
+		font-size: 1.05rem;
+		color: var(--text-muted);
+		text-wrap: pretty;
+	}
+</style>

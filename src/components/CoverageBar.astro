@@ -1,0 +1,187 @@
+---
+// src/components/CoverageBar.astro
+interface CountryCatalog {
+	iso: string;
+	country: string;
+	agency: string;
+	fullName: string;
+}
+
+const countries: CountryCatalog[] = [
+	{
+		iso: 'CL',
+		country: 'Chile',
+		agency: 'Sernageomin',
+		fullName: 'Servicio Nacional de Geología y Minería',
+	},
+	{
+		iso: 'PE',
+		country: 'Perú',
+		agency: 'INGEMMET',
+		fullName: 'Instituto Geológico, Minero y Metalúrgico',
+	},
+	{
+		iso: 'MX',
+		country: 'México',
+		agency: 'SGM',
+		fullName: 'Servicio Geológico Mexicano',
+	},
+	{
+		iso: 'CO',
+		country: 'Colombia',
+		agency: 'SGC',
+		fullName: 'Servicio Geológico Colombiano',
+	},
+	{
+		iso: 'AR',
+		country: 'Argentina',
+		agency: 'SEGEMAR',
+		fullName: 'Servicio Geológico Minero Argentino',
+	},
+	{
+		iso: 'GT',
+		country: 'Guatemala',
+		agency: 'MAGA / IGN',
+		fullName: 'Ministerio de Agricultura, Ganadería y Alimentación / Instituto Geográfico Nacional',
+	},
+];
+---
+
+<section id="cobertura" class="coverage-bar" aria-labelledby="coverage-heading">
+	<div class="container">
+		<div class="coverage-header">
+			<p id="coverage-heading" class="coverage-label">
+				Catálogos geológicos oficiales integrados en Latinoamérica
+			</p>
+		</div>
+
+		<ul class="coverage-grid">
+			{
+				countries.map((item) => (
+					<li class="country-item" title={item.fullName}>
+						<span class="iso-badge" aria-hidden="true">
+							{item.iso}
+						</span>
+						<div class="country-info">
+							<span class="country-name">{item.country}</span>
+							<span class="agency-name">{item.agency}</span>
+						</div>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>
+
+<style>
+	.coverage-bar {
+		background-color: var(--surface);
+		border-bottom: 1px solid var(--card-border);
+		padding: 36px 0;
+	}
+
+	.coverage-header {
+		text-align: center;
+		margin-bottom: 24px;
+	}
+
+	.coverage-label {
+		margin: 0;
+		font-size: 0.78rem;
+		font-weight: 700;
+		letter-spacing: 0.09em;
+		text-transform: uppercase;
+		color: var(--text-muted);
+	}
+
+	.coverage-grid {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(6, 1fr);
+		gap: 12px;
+	}
+
+	.country-item {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		padding: 12px 14px;
+		background-color: var(--bg-light);
+		border: 1px solid var(--card-border);
+		border-radius: 10px;
+		transition: border-color 0.2s ease, background-color 0.2s ease;
+	}
+
+	.country-item:hover {
+		border-color: #d1d5db;
+		background-color: #ffffff;
+	}
+
+	.iso-badge {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 34px;
+		height: 34px;
+		border-radius: 8px;
+		background-color: var(--bg-dark);
+		color: var(--primary-color);
+		font-size: 0.72rem;
+		font-weight: 800;
+		letter-spacing: 0.04em;
+		flex-shrink: 0;
+	}
+
+	.country-info {
+		display: flex;
+		flex-direction: column;
+		min-width: 0;
+	}
+
+	.country-name {
+		font-size: 0.9rem;
+		font-weight: 700;
+		color: var(--text-main);
+		line-height: 1.25;
+	}
+
+	.agency-name {
+		font-size: 0.76rem;
+		font-weight: 500;
+		color: var(--text-muted);
+		line-height: 1.3;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	@media (max-width: 1024px) {
+		.coverage-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	@media (max-width: 560px) {
+		.coverage-bar {
+			padding: 28px 0;
+		}
+
+		.coverage-grid {
+			grid-template-columns: repeat(2, 1fr);
+			gap: 10px;
+		}
+
+		.country-item {
+			padding: 10px 12px;
+			gap: 10px;
+		}
+
+		.iso-badge {
+			width: 30px;
+			height: 30px;
+			font-size: 0.68rem;
+		}
+	}
+</style>

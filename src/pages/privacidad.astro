@@ -1,0 +1,329 @@
+---
+// src/pages/privacidad.astro
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+	title="Política de Privacidad | Smart Geotecnia — Arietis Software"
+	description="Política de Privacidad, tratamiento de datos técnicos y procedimiento de eliminación de cuenta de Smart Geotecnia por Arietis Software."
+	canonicalPath="/privacidad"
+>
+	<header class="legal-header">
+		<div class="topo-background" aria-hidden="true"></div>
+
+		<nav class="top-nav container" aria-label="Navegación principal">
+			<a href="/" class="brand-mark">
+				<img src="/logo.png" alt="" width="28" height="28" />
+				<span>Arietis Software</span>
+			</a>
+			<a href="/" class="back-link">
+				<svg
+					width="16"
+					height="16"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+					aria-hidden="true"
+				>
+					<line x1="19" y1="12" x2="5" y2="12"></line>
+					<polyline points="12 19 5 12 12 5"></polyline>
+				</svg>
+				Volver al inicio
+			</a>
+		</nav>
+
+		<div class="legal-hero container">
+			<span class="legal-eyebrow">Marco Legal y Seguridad de Datos</span>
+			<h1>Política de Privacidad</h1>
+			<p class="legal-meta">Aplicación: <strong>Smart Geotecnia</strong> • Responsable: <strong>Arietis Software</strong> • Última actualización: <strong>Diciembre de 2026</strong></p>
+		</div>
+	</header>
+
+	<main class="legal-main">
+		<div class="container">
+			<article class="legal-card">
+				<p class="legal-intro">En <strong>Arietis Software</strong> respetamos la privacidad de los profesionales, empresas e instituciones que utilizan <strong>Smart Geotecnia</strong>. Esta Política de Privacidad explica de forma transparente qué datos se recopilan, cómo se utilizan, cómo se protegen y cómo puedes solicitar la eliminación total de tu cuenta.</p>
+
+				<section class="legal-section">
+					<h2>1. Información que recopilamos</h2>
+					<p>Smart Geotecnia recopila únicamente la información mínima necesaria para operar su funcionalidad técnica y autenticar cuentas de usuario:</p>
+					<ul>
+						<li><strong>Información personal (Cuenta de usuario):</strong> Al registrarte o iniciar sesión, recopilamos tu dirección de correo electrónico y credenciales de acceso gestionadas de forma cifrada mediante <strong>Google Firebase Authentication</strong>, junto con los metadatos básicos de vigencia y estado de cuenta en <strong>Cloud Firestore</strong>.</li>
+						<li><strong>Datos de ubicación (GPS):</strong> La aplicación solicita acceso a tu ubicación precisa y aproximada exclusivamente cuando utilizas funciones de georreferenciación de calicatas, ensayos in-situ, geofísica, conversión de coordenadas (WGS84 a UTM), descarga de cuadrantes offline o consulta de cartografía geológica oficial en el Modo Explorador y Prevuelo Geotécnico.</li>
+						<li><strong>Datos técnicos y fotografías de proyectos:</strong> Las descripciones estratigráficas (SUCS/ASTM), mediciones de ensayos (Porchet, Absorción, SEV, MASW, entre otros), trazados técnicos (Markup) y anexos fotográficos son de <strong>propiedad exclusiva del usuario o su organización</strong> y se almacenan localmente en el dispositivo para garantizar la operación 100% offline.</li>
+					</ul>
+				</section>
+
+				<section class="legal-section">
+					<h2>2. Uso de la información</h2>
+					<p>Los datos recopilados se utilizan única y exclusivamente para:</p>
+					<ul>
+						<li>Autenticar tu acceso, administrar tu perfil y validar la vigencia de licencias o accesos corporativos.</li>
+						<li>Cruzar coordenadas geográficas con catálogos geológicos oficiales regionales (Chile, Perú, México, Colombia, Argentina y Guatemala) para entregar diagnósticos geotécnicos y geofísicos en terreno.</li>
+						<li>Permitir la generación local y exportación bajo demanda de entregables técnicos (paquetes ZIP con Excel institucional <code>.xlsx</code>, bases CSV, mapas KMZ y carpetas fotográficas).</li>
+						<li>Atender solicitudes de soporte técnico o licenciamiento enviadas por el usuario a nuestro canal oficial.</li>
+					</ul>
+				</section>
+
+				<section class="legal-section">
+					<h2>3. No compartición con terceros</h2>
+					<p><strong>No vendemos, alquilamos ni compartimos</strong> direcciones de correo electrónico, coordenadas GPS ni información técnica de proyectos con terceras empresas con fines comerciales, publicitarios o de perfilamiento. La infraestructura de autenticación y consulta cartográfica opera exclusivamente sobre los servicios seguros de Google Cloud / Firebase.</p>
+				</section>
+
+				<section class="legal-section">
+					<h2>4. Seguridad y almacenamiento</h2>
+					<ul>
+						<li><strong>Cifrado en tránsito:</strong> Toda comunicación entre la aplicación y nuestros servidores se transmite cifrada mediante protocolos estándar <strong>HTTPS / TLS</strong>.</li>
+						<li><strong>Protección de credenciales:</strong> Las contraseñas nunca se almacenan en texto plano y son administradas directamente por la infraestructura de seguridad de Google Firebase.</li>
+						<li><strong>Control local en el dispositivo:</strong> Los proyectos, fotografías y reportes exportados permanecen bajo control directo del usuario dentro de su dispositivo móvil, sin subirse a servidores públicos ni repositorios externos.</li>
+					</ul>
+				</section>
+
+				<section id="eliminacion" class="legal-section highlight-section">
+					<h2>5. Retención y eliminación de cuenta y datos</h2>
+					<p>Conservamos los datos de tu cuenta únicamente mientras mantengas un perfil activo en Smart Geotecnia. Puedes solicitar en cualquier momento la eliminación total y permanente de tu cuenta y de los registros asociados en nuestros servidores siguiendo estos pasos:</p>
+					<ol>
+						<li>Envía un correo electrónico desde la dirección registrada en la aplicación a <a href="mailto:contacto@arietisgeo.cl?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Smart%20Geotecnia"><strong>contacto@arietisgeo.cl</strong></a>.</li>
+						<li>Indica en el asunto: <em>"Solicitud de eliminación de cuenta - Smart Geotecnia"</em>.</li>
+						<li>Nuestro equipo eliminará definitivamente tus credenciales de Firebase Authentication y tu registro de perfil en Cloud Firestore en un plazo máximo de <strong>72 horas hábiles</strong>, enviándote confirmación por correo.</li>
+					</ol>
+					<p class="legal-note"><strong>Nota sobre datos locales:</strong> Debido a la arquitectura 100% offline, los proyectos, estratigrafías y fotografías almacenados en la memoria interna de tu teléfono se eliminan directamente desde la aplicación o al desinstalarla de tu dispositivo.</p>
+				</section>
+
+				<section class="legal-section">
+					<h2>6. Permisos del dispositivo</h2>
+					<p>Para operar correctamente en terreno, Smart Geotecnia puede solicitar permisos de <strong>Ubicación</strong> (georreferenciación y Modo Explorador), <strong>Cámara / Almacenamiento</strong> (captura e inclusión de fotografías en actas) y <strong>Micrófono</strong> (dictado por voz opcional para observaciones). Puedes revocar estos permisos en cualquier momento desde los ajustes de Android.</p>
+				</section>
+
+				<section class="legal-section">
+					<h2>7. Cambios y contacto</h2>
+					<p>Arietis Software podrá actualizar esta Política de Privacidad para reflejar mejoras funcionales o requisitos regulatorios. Cualquier modificación será publicada en esta misma dirección (<code>https://arietisgeo.cl/privacidad</code>) indicando la fecha de actualización vigente.</p>
+					<p>Si tienes consultas sobre privacidad, seguridad de datos o cumplimiento corporativo, contáctanos directamente en <a href="mailto:contacto@arietisgeo.cl"><strong>contacto@arietisgeo.cl</strong></a>.</p>
+				</section>
+			</article>
+		</div>
+	</main>
+
+	<Footer />
+</Layout>
+
+<style>
+	.legal-header {
+		position: relative;
+		background-color: var(--bg-dark);
+		color: #ffffff;
+		padding-bottom: 56px;
+		overflow: hidden;
+		border-bottom: 1px solid var(--dark-border);
+	}
+
+	.topo-background {
+		position: absolute;
+		inset: 0;
+		opacity: 0.05;
+		background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='1' fill-rule='evenodd'/%3E%3C/svg%3E");
+		pointer-events: none;
+	}
+
+	.top-nav {
+		position: relative;
+		z-index: 10;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding-top: 22px;
+		padding-bottom: 22px;
+		margin-bottom: 36px;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+
+	.brand-mark {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		text-decoration: none;
+		font-size: 0.95rem;
+		font-weight: 700;
+		color: #f9fafb;
+	}
+
+	.brand-mark img {
+		border-radius: 7px;
+	}
+
+	.back-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: #d1d5db;
+		text-decoration: none;
+		padding: 8px 14px;
+		border-radius: 8px;
+		border: 1px solid rgba(255, 255, 255, 0.14);
+		background-color: rgba(255, 255, 255, 0.05);
+		transition: all 0.2s ease;
+	}
+
+	.back-link:hover {
+		color: #ffffff;
+		background-color: rgba(255, 255, 255, 0.1);
+		border-color: rgba(255, 255, 255, 0.24);
+	}
+
+	.legal-hero {
+		position: relative;
+		z-index: 10;
+		max-width: 860px;
+	}
+
+	.legal-eyebrow {
+		display: inline-block;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--primary-color);
+		margin-bottom: 10px;
+	}
+
+	.legal-hero h1 {
+		margin: 0 0 12px;
+		font-size: clamp(2rem, 4vw, 2.75rem);
+		font-weight: 800;
+		letter-spacing: -0.025em;
+		color: #ffffff;
+	}
+
+	.legal-meta {
+		margin: 0;
+		font-size: 0.95rem;
+		color: #9ca3af;
+	}
+
+	.legal-meta strong {
+		color: #e5e7eb;
+	}
+
+	/* Cuerpo del documento */
+	.legal-main {
+		padding: 56px 0 72px;
+		background-color: var(--bg-light);
+	}
+
+	.legal-card {
+		max-width: 860px;
+		margin: 0 auto;
+		background-color: var(--surface);
+		border: 1px solid var(--card-border);
+		border-radius: 16px;
+		padding: 48px 44px;
+		box-shadow: 0 6px 20px -6px rgba(17, 24, 39, 0.05);
+	}
+
+	.legal-intro {
+		margin: 0 0 32px;
+		padding-bottom: 24px;
+		border-bottom: 1px solid var(--card-border);
+		font-size: 1.02rem;
+		color: var(--text-secondary);
+		line-height: 1.7;
+	}
+
+	.legal-section {
+		margin-bottom: 32px;
+	}
+
+	.legal-section:last-child {
+		margin-bottom: 0;
+	}
+
+	.legal-section h2 {
+		margin: 0 0 12px;
+		font-size: 1.2rem;
+		font-weight: 800;
+		letter-spacing: -0.015em;
+		color: var(--text-main);
+	}
+
+	.legal-section p {
+		margin: 0 0 12px;
+		font-size: 0.96rem;
+		color: var(--text-secondary);
+		line-height: 1.7;
+	}
+
+	.legal-section p:last-child {
+		margin-bottom: 0;
+	}
+
+	.legal-section ul,
+	.legal-section ol {
+		margin: 8px 0 0;
+		padding-left: 22px;
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.legal-section li {
+		font-size: 0.95rem;
+		color: var(--text-secondary);
+		line-height: 1.65;
+	}
+
+	.legal-section strong {
+		color: var(--text-main);
+		font-weight: 600;
+	}
+
+	.legal-section a {
+		color: var(--primary-hover);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	.legal-section code {
+		font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+		font-size: 0.88em;
+		background-color: #f3f4f6;
+		padding: 2px 6px;
+		border-radius: 5px;
+		color: var(--text-main);
+	}
+
+	.highlight-section {
+		background-color: var(--bg-light);
+		border: 1px solid var(--card-border);
+		border-left: 4px solid var(--primary-color);
+		border-radius: 10px;
+		padding: 24px 24px;
+	}
+
+	.legal-note {
+		margin-top: 16px !important;
+		padding-top: 14px;
+		border-top: 1px solid var(--card-border);
+		font-size: 0.9rem !important;
+		color: var(--text-muted) !important;
+	}
+
+	@media (max-width: 768px) {
+		.legal-main {
+			padding: 36px 0 56px;
+		}
+
+		.legal-card {
+			padding: 28px 20px;
+		}
+
+		.highlight-section {
+			padding: 20px 16px;
+		}
+	}
+</style>

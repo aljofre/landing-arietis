@@ -1,0 +1,316 @@
+---
+// src/components/FeaturesGrid.astro
+---
+
+<section id="modulos" class="modules-section" aria-labelledby="modules-heading">
+	<div class="container">
+		<div class="section-header">
+			<span class="section-eyebrow">Flujo Completo de Terreno a Gabinete</span>
+			<h2 id="modules-heading">Cuatro módulos diseñados para faena real</h2>
+			<p>
+				Cada etapa de la campaña geotécnica y geofísica está estandarizada para capturar datos
+				sin errores en terreno y entregar documentación lista para revisión del mandante.
+			</p>
+		</div>
+
+		<div class="modules-grid">
+			<!-- Pilar 1: Exploración Directa -->
+			<article class="module-card">
+				<div class="module-top">
+					<div class="icon-wrapper" aria-hidden="true">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M14.531 12.469L6.619 20.38a1 1 0 1 1-1.414-1.414l7.912-7.912"></path>
+							<path d="M15.686 4.314A3.429 3.429 0 0 0 10.835 4L8.5 6.336l9.164 9.164 2.336-2.336a3.428 3.428 0 0 0-.314-4.851z"></path>
+						</svg>
+					</div>
+					<span class="module-tag">Norma SUCS / ASTM</span>
+				</div>
+
+				<h3>Exploración Directa y Logueo de Calicatas</h3>
+				<p class="module-lead">
+					Registro estratigráfico estructurado por Unidades Estratigráficas (UE) con
+					visualización técnica en tiempo real.
+				</p>
+
+				<ul class="module-list">
+					<li>Clasificación <strong>USCS / SUCS</strong> (Gravas, Arenas, Limos y Arcillas), granulometría, tamaño máximo de clastos, compacidad, consistencia, humedad, dilatancia, resistencia seca y plasticidad.</li>
+					<li><strong>Columna estratigráfica visual automática</strong> con achurados y simbología técnica normada.</li>
+					<li>Registro de <strong>Nivel Freático (Napa)</strong> y dictado de observaciones por voz en terreno.</li>
+					<li>Anexo fotográfico estandarizado y herramienta de dibujo técnico (<strong>Markup</strong>) sobre fotografías.</li>
+				</ul>
+			</article>
+
+			<!-- Pilar 2: Ensayos In-Situ y Geofísica -->
+			<article class="module-card">
+				<div class="module-top">
+					<div class="icon-wrapper" aria-hidden="true">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+						</svg>
+					</div>
+					<span class="module-tag">Data Loggers en Vivo</span>
+				</div>
+
+				<h3>Ensayos In-Situ y Geofísica en Terreno</h3>
+				<p class="module-lead">
+					Cálculo automático, curvas en tiempo real y fichas técnicas para campañas de
+					permeabilidad, geoeléctrica y sísmica.
+				</p>
+
+				<ul class="module-list">
+					<li><strong>Permeabilidad e Infiltración (Porchet e Índice de Absorción):</strong> cronómetro predictivo inteligente, curva de infiltración, tasa (cm/min) y coeficiente <em>K</em> en tiempo real.</li>
+					<li><strong>Sondeo Eléctrico Vertical (SEV — Schlumberger):</strong> factor geométrico <em>K</em> automático, resistividad aparente, gráfico logarítmico en vivo e interpretación de curvas (Tipo A, Q, H, K).</li>
+					<li>Fichas técnicas integradas para <strong>MASW</strong>, <strong>REMI</strong>, <strong>Refracción Sísmica</strong>, <strong>Nakamura (HVSR)</strong>, <strong>Cono de Arena</strong>, <strong>CBR In-Situ</strong>, <strong>Placa de Carga</strong> y <strong>Resistividad Térmica</strong>.</li>
+				</ul>
+			</article>
+
+			<!-- Pilar 3: Mapas Offline y KMZ/KML -->
+			<article class="module-card">
+				<div class="module-top">
+					<div class="icon-wrapper" aria-hidden="true">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+							<line x1="8" y1="2" x2="8" y2="18"></line>
+							<line x1="16" y1="6" x2="16" y2="22"></line>
+						</svg>
+					</div>
+					<span class="module-tag">100% Offline</span>
+				</div>
+
+				<h3>Gestor de Tareas KMZ/KML y Mapas Offline</h3>
+				<p class="module-lead">
+					Navega e inspecciona tus puntos de exploración en zonas remotas sin depender de la
+					cobertura celular.
+				</p>
+
+				<ul class="module-list">
+					<li>Importa tus campañas directamente desde archivos <strong>KMZ o KML</strong> de Google Earth.</li>
+					<li>Descarga cuadrantes de <strong>mapas satelitales y topográficos</strong> antes de salir a faena para navegar completamente desconectado.</li>
+					<li>Conversión automática de coordenadas geográficas (<strong>WGS84</strong>) a <strong>UTM</strong> (Este, Norte y Huso) con registro de cota y hora de apertura.</li>
+				</ul>
+			</article>
+
+			<!-- Pilar 4: Exportación de Gabinete -->
+			<article class="module-card module-card--highlight">
+				<div class="module-top">
+					<div class="icon-wrapper" aria-hidden="true">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+							<polyline points="14 2 14 8 20 8"></polyline>
+							<line x1="16" y1="13" x2="8" y2="13"></line>
+							<line x1="16" y1="17" x2="8" y2="17"></line>
+							<polyline points="10 9 9 9 8 9"></polyline>
+						</svg>
+					</div>
+					<span class="module-tag">Paquete ZIP en 1 Clic</span>
+				</div>
+
+				<h3>Exportación de Gabinete Institucional</h3>
+				<p class="module-lead">
+					Elimina horas de digitación manual generando un entregable estructurado y listo para
+					compartir con el mandante.
+				</p>
+
+				<ol class="deliverables-list">
+					<li><strong>Informe Excel Institucional (.xlsx):</strong> Resumen Ejecutivo, Actas de Calicatas con tramas gráficas SUCS, memorias de cálculo de infiltración/SEV y recuadros fotográficos.</li>
+					<li><strong>Bases de datos CSV:</strong> tablas maestras de estratigrafía y coordenadas listas para SIG o software de modelamiento.</li>
+					<li><strong>Mapa KMZ consolidado:</strong> Súper-Pines interactivos con la ficha técnica de cada punto en Google Earth.</li>
+					<li><strong>Carpetas fotográficas:</strong> imágenes renombradas y organizadas automáticamente por punto de exploración.</li>
+				</ol>
+			</article>
+		</div>
+	</div>
+</section>
+
+<style>
+	.modules-section {
+		padding: 88px 0;
+		background-color: var(--surface);
+	}
+
+	.modules-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 24px;
+	}
+
+	.module-card {
+		background-color: var(--surface);
+		padding: 34px 30px;
+		border-radius: 14px;
+		border: 1px solid var(--card-border);
+		box-shadow: 0 4px 10px -2px rgba(17, 24, 39, 0.04);
+		transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+		position: relative;
+		overflow: hidden;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.module-card::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 3px;
+		background: linear-gradient(90deg, var(--primary-color), #fcd34d);
+		transform: scaleX(0);
+		transform-origin: left;
+		transition: transform 0.35s ease;
+	}
+
+	.module-card:hover {
+		transform: translateY(-5px);
+		box-shadow: 0 20px 36px -14px rgba(17, 24, 39, 0.1);
+		border-color: #d1d5db;
+	}
+
+	.module-card:hover::before {
+		transform: scaleX(1);
+	}
+
+	.module-card--highlight {
+		background-color: var(--bg-light);
+	}
+
+	.module-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		margin-bottom: 22px;
+	}
+
+	.icon-wrapper {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 50px;
+		height: 50px;
+		background-color: #f3f4f6;
+		color: #374151;
+		border-radius: 12px;
+		transition: background-color 0.25s ease, color 0.25s ease;
+	}
+
+	.module-card:hover .icon-wrapper {
+		background-color: var(--primary-soft);
+		color: var(--primary-hover);
+	}
+
+	.module-tag {
+		display: inline-block;
+		padding: 5px 11px;
+		border-radius: 999px;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: var(--text-secondary);
+		background-color: #f3f4f6;
+		border: 1px solid var(--card-border);
+	}
+
+	.module-card--highlight .module-tag {
+		background-color: var(--primary-soft);
+		color: var(--primary-hover);
+		border-color: rgba(245, 158, 11, 0.3);
+	}
+
+	.module-card h3 {
+		margin: 0 0 10px;
+		font-size: 1.25rem;
+		font-weight: 800;
+		letter-spacing: -0.015em;
+		color: var(--text-main);
+		line-height: 1.3;
+	}
+
+	.module-lead {
+		margin: 0 0 20px;
+		font-size: 0.95rem;
+		color: var(--text-muted);
+		line-height: 1.55;
+	}
+
+	.module-list,
+	.deliverables-list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		border-top: 1px solid var(--card-border);
+		padding-top: 20px;
+	}
+
+	.module-list li,
+	.deliverables-list li {
+		position: relative;
+		padding-left: 22px;
+		font-size: 0.92rem;
+		color: var(--text-secondary);
+		line-height: 1.55;
+	}
+
+	.module-list li::before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 9px;
+		width: 7px;
+		height: 7px;
+		border-radius: 50%;
+		background-color: var(--primary-color);
+	}
+
+	.deliverables-list {
+		counter-reset: deliverable;
+	}
+
+	.deliverables-list li {
+		counter-increment: deliverable;
+		padding-left: 28px;
+	}
+
+	.deliverables-list li::before {
+		content: counter(deliverable);
+		position: absolute;
+		left: 0;
+		top: 2px;
+		width: 20px;
+		height: 20px;
+		border-radius: 5px;
+		background-color: var(--bg-dark);
+		color: var(--primary-color);
+		font-size: 0.72rem;
+		font-weight: 800;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.module-list strong,
+	.deliverables-list strong {
+		color: var(--text-main);
+		font-weight: 600;
+	}
+
+	@media (max-width: 900px) {
+		.modules-section {
+			padding: 68px 0;
+		}
+
+		.modules-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 560px) {
+		.module-card {
+			padding: 26px 20px;
+		}
+	}
+</style>

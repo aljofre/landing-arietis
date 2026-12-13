@@ -1,0 +1,380 @@
+---
+// src/components/ExplorerSection.astro
+---
+
+<section id="explorador" class="explorer-section" aria-labelledby="explorer-heading">
+	<div class="container">
+		<div class="section-header">
+			<span class="section-eyebrow">Modo Explorador y Prevuelo Geológico</span>
+			<h2 id="explorer-heading">Inteligencia geotécnica antes de excavar</h2>
+			<p>
+				Apunta con la mira táctica en el mapa o captura tu posición GPS para cruzar tus
+				coordenadas con catálogos oficiales. El motor analítico procesa la unidad geológica,
+				litología y edad para entregar un pre-diagnóstico técnico inmediato.
+			</p>
+		</div>
+
+		<div class="explorer-grid">
+			<!-- Columna izquierda: 4 parámetros del motor -->
+			<div class="inference-list">
+				<article class="inference-item">
+					<div class="inference-icon" aria-hidden="true">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+							<polyline points="2 17 12 22 22 17"></polyline>
+							<polyline points="2 12 12 17 22 12"></polyline>
+						</svg>
+					</div>
+					<div>
+						<h3>Clasificación del Medio</h3>
+						<p>Identifica automáticamente si el terreno corresponde a <strong>Macizo Rocoso</strong>, <strong>Suelo Fino Cohesivo</strong> o <strong>Depósito Granular</strong> a partir de la litología oficial.</p>
+					</div>
+				</article>
+
+				<article class="inference-item">
+					<div class="inference-icon" aria-hidden="true">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+						</svg>
+					</div>
+					<div>
+						<h3>Excavabilidad y Ripabilidad</h3>
+						<p>Estima la dificultad mecánica y la probabilidad de rechazo con retroexcavadora para planificar maquinaria, martillo hidráulico o tiempos de faena antes de movilizar cuadrillas.</p>
+					</div>
+				</article>
+
+				<article class="inference-item">
+					<div class="inference-icon" aria-hidden="true">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+							<line x1="12" y1="8" x2="12" y2="12"></line>
+							<line x1="12" y1="16" x2="12.01" y2="16"></line>
+						</svg>
+					</div>
+					<div>
+						<h3>Seguridad y Estabilidad de Paredes</h3>
+						<p>Advierte sobre condiciones de cohesión, riesgo de desprendimiento en zanjas abiertas o pérdida de estabilidad frente a humedad y nivel freático.</p>
+					</div>
+				</article>
+
+				<article class="inference-item">
+					<div class="inference-icon" aria-hidden="true">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+						</svg>
+					</div>
+					<div>
+						<h3>Expectativa Geofísica (Vs y Resistividad)</h3>
+						<p>Proyecta velocidades de onda de corte (<strong>Vs</strong>), profundidad de basamento acústico y rangos de resistividad eléctrica esperada (<strong>Ohm-m</strong>) para campañas sísmicas y geoeléctricas.</p>
+					</div>
+				</article>
+			</div>
+
+			<!-- Columna derecha: Panel técnico ilustrativo en HTML/CSS puro -->
+			<aside class="diagnostic-panel" aria-label="Ejemplo de salida del Motor de Inteligencia Geotécnica">
+				<div class="panel-topbar">
+					<div class="panel-title-group">
+						<span class="status-dot" aria-hidden="true"></span>
+						<span class="panel-label">DIAGNÓSTICO DE PREVUELO</span>
+					</div>
+					<span class="panel-coords">UTM 19H • WGS84</span>
+				</div>
+
+				<div class="panel-body">
+					<div class="unit-header">
+						<span class="unit-code">UNIDAD Q1</span>
+						<span class="unit-class">Depósito Granular</span>
+					</div>
+
+					<div class="lithology-box">
+						<span class="box-kicker">Cartografía Geológica Oficial</span>
+						<p>
+							Depósitos aluviales, coluviales y de remoción en masa. Gravas, arenas y
+							limos subordinados del Cuaternario.
+						</p>
+					</div>
+
+					<div class="metrics-stack">
+						<div class="metric-row">
+							<span class="metric-key">Excavabilidad</span>
+							<span class="metric-value">
+								Alta ripabilidad. Suelo suelto a medianamente denso, favorable para
+								retroexcavadora.
+							</span>
+						</div>
+
+						<div class="metric-row">
+							<span class="metric-key">Estabilidad</span>
+							<span class="metric-value">
+								Baja cohesión en paredes. Evaluar riesgo de desprendimiento en
+								calicatas y zanjas abiertas.
+							</span>
+						</div>
+
+						<div class="metric-row">
+							<span class="metric-key">Geofísica <span class="unit-preserve">(Vs / &rho;)</span></span>
+							<span class="metric-value">
+								Buen medio de propagación sísmica. Resistividad media-alta con alto
+								contraste ante nivel freático.
+							</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="panel-footer">
+					<span>Mira táctica + Brújula dinámica</span>
+					<span>Reporte compartible en 1 toque</span>
+				</div>
+			</aside>
+		</div>
+	</div>
+</section>
+
+<style>
+	.explorer-section {
+		padding: 88px 0;
+		background-color: var(--bg-light);
+		border-bottom: 1px solid var(--card-border);
+	}
+
+	.explorer-grid {
+		display: grid;
+		grid-template-columns: 1.1fr 0.9fr;
+		gap: 44px;
+		align-items: center;
+	}
+
+	/* Lista izquierda */
+	.inference-list {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	.inference-item {
+		display: flex;
+		align-items: flex-start;
+		gap: 16px;
+		padding: 20px 22px;
+		background-color: var(--surface);
+		border: 1px solid var(--card-border);
+		border-radius: 12px;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.inference-item:hover {
+		border-color: #d1d5db;
+		box-shadow: 0 10px 24px -12px rgba(17, 24, 39, 0.12);
+	}
+
+	.inference-icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+		border-radius: 10px;
+		background-color: var(--primary-soft);
+		color: var(--primary-hover);
+		border: 1px solid rgba(245, 158, 11, 0.25);
+		flex-shrink: 0;
+	}
+
+	.inference-item h3 {
+		margin: 0 0 6px;
+		font-size: 1.05rem;
+		font-weight: 700;
+		color: var(--text-main);
+	}
+
+	.inference-item p {
+		margin: 0;
+		font-size: 0.94rem;
+		color: var(--text-muted);
+		line-height: 1.55;
+	}
+
+	.inference-item strong {
+		color: var(--text-secondary);
+		font-weight: 600;
+	}
+
+	/* Panel técnico oscuro (derecha) */
+	.diagnostic-panel {
+		background-color: var(--bg-dark);
+		color: #f9fafb;
+		border-radius: 16px;
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		box-shadow: 0 24px 48px -16px rgba(17, 24, 39, 0.35);
+		overflow: hidden;
+	}
+
+	.panel-topbar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		padding: 16px 22px;
+		background-color: rgba(255, 255, 255, 0.03);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+
+	.panel-title-group {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+	}
+
+	.status-dot {
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+		background-color: var(--primary-color);
+		box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+	}
+
+	.panel-label {
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #e5e7eb;
+	}
+
+	.panel-coords {
+		font-size: 0.72rem;
+		font-weight: 600;
+		color: #9ca3af;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.panel-body {
+		padding: 24px 22px;
+		display: flex;
+		flex-direction: column;
+		gap: 18px;
+	}
+
+	.unit-header {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.unit-code {
+		display: inline-block;
+		padding: 5px 10px;
+		border-radius: 6px;
+		background-color: var(--primary-color);
+		color: var(--bg-dark);
+		font-size: 0.76rem;
+		font-weight: 800;
+		letter-spacing: 0.04em;
+	}
+
+	.unit-class {
+		font-size: 1.05rem;
+		font-weight: 700;
+		color: #ffffff;
+	}
+
+	.lithology-box {
+		padding: 14px 16px;
+		background-color: rgba(255, 255, 255, 0.04);
+		border: 1px solid rgba(255, 255, 255, 0.08);
+		border-radius: 10px;
+	}
+
+	.box-kicker {
+		display: block;
+		font-size: 0.72rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.07em;
+		color: var(--primary-color);
+		margin-bottom: 6px;
+	}
+
+	.lithology-box p {
+		margin: 0;
+		font-size: 0.88rem;
+		color: #d1d5db;
+		line-height: 1.5;
+	}
+
+	.metrics-stack {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	.metric-row {
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
+		padding-bottom: 12px;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+
+	.metric-row:last-child {
+		padding-bottom: 0;
+		border-bottom: none;
+	}
+
+	.metric-key {
+		font-size: 0.76rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: #9ca3af;
+	}
+
+	.unit-preserve {
+		text-transform: none;
+		letter-spacing: 0.02em;
+	}
+
+	.metric-value {
+		font-size: 0.88rem;
+		color: #f3f4f6;
+		line-height: 1.45;
+	}
+
+	.panel-footer {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 8px;
+		padding: 14px 22px;
+		background-color: rgba(255, 255, 255, 0.03);
+		border-top: 1px solid rgba(255, 255, 255, 0.08);
+		font-size: 0.76rem;
+		font-weight: 500;
+		color: #9ca3af;
+	}
+
+	@media (max-width: 960px) {
+		.explorer-section {
+			padding: 68px 0;
+		}
+
+		.explorer-grid {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+	}
+
+	@media (max-width: 560px) {
+		.inference-item {
+			padding: 16px;
+		}
+
+		.panel-topbar,
+		.panel-body,
+		.panel-footer {
+			padding-left: 16px;
+			padding-right: 16px;
+		}
+	}
+</style>

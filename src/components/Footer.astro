@@ -1,0 +1,242 @@
+---
+// src/components/Footer.astro
+const playStoreUrl = 'https://play.google.com/store/apps/details?id=cl.arietis.smartgeotecnia';
+const currentYear = 2026;
+---
+
+<footer id="contacto" class="site-footer">
+	<div class="container">
+		<div class="cta-box">
+			<div class="cta-text">
+				<span class="cta-eyebrow">Smart Geotecnia • v2.6</span>
+				<h2>Construido desde el terreno, para la ingeniería y geología de toda Latinoamérica</h2>
+				<p>
+					¿Consultas técnicas, sugerencias de mejora o licenciamiento para equipos y
+					cuadrillas de terreno? Escríbenos directamente o descarga la suite oficial en
+					Google Play.
+				</p>
+			</div>
+
+			<div class="cta-actions">
+				<a href="mailto:contacto@arietisgeo.cl" class="btn-contact">
+					<svg
+						width="18"
+						height="18"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						aria-hidden="true"
+					>
+						<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+						<polyline points="22,6 12,13 2,6"></polyline>
+					</svg>
+					contacto@arietisgeo.cl
+				</a>
+
+				<a
+					href={playStoreUrl}
+					class="btn-store"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<svg
+						width="18"
+						height="18"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2.2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						aria-hidden="true"
+					>
+						<polygon points="5 3 19 12 5 21 5 3"></polygon>
+					</svg>
+					Google Play
+				</a>
+			</div>
+		</div>
+
+		<div class="footer-bottom">
+			<div class="footer-brand">
+				<img src="/logo.png" alt="" width="24" height="24" />
+				<span>&copy; {currentYear} Arietis Software. Todos los derechos reservados.</span>
+			</div>
+
+			<nav class="footer-legal" aria-label="Enlaces legales y de navegación">
+				<a href="/">Inicio</a>
+				<a href="/privacidad">Política de Privacidad</a>
+				<a href="mailto:contacto@arietisgeo.cl">Soporte</a>
+			</nav>
+		</div>
+	</div>
+</footer>
+
+<style>
+	.site-footer {
+		background-color: var(--bg-light);
+		border-top: 1px solid var(--card-border);
+		padding: 64px 0 36px;
+	}
+
+	.cta-box {
+		background-color: var(--bg-dark);
+		color: #ffffff;
+		border-radius: 16px;
+		padding: 44px 40px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 36px;
+		border: 1px solid var(--dark-border);
+		box-shadow: 0 20px 40px -18px rgba(17, 24, 39, 0.35);
+	}
+
+	.cta-text {
+		max-width: 600px;
+	}
+
+	.cta-eyebrow {
+		display: inline-block;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--primary-color);
+		margin-bottom: 10px;
+	}
+
+	.cta-text h2 {
+		margin: 0 0 12px;
+		font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		line-height: 1.25;
+		color: #ffffff;
+	}
+
+	.cta-text p {
+		margin: 0;
+		font-size: 0.96rem;
+		color: #9ca3af;
+		line-height: 1.6;
+	}
+
+	.cta-actions {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		flex-shrink: 0;
+		min-width: 240px;
+	}
+
+	.btn-contact,
+	.btn-store {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		padding: 13px 22px;
+		border-radius: 8px;
+		font-size: 0.92rem;
+		font-weight: 700;
+		text-decoration: none;
+		transition: all 0.2s ease;
+	}
+
+	.btn-contact {
+		background-color: var(--primary-color);
+		color: var(--bg-dark);
+	}
+
+	.btn-contact:hover {
+		background-color: var(--primary-hover);
+		transform: translateY(-1px);
+	}
+
+	.btn-store {
+		background-color: rgba(255, 255, 255, 0.06);
+		color: #f3f4f6;
+		border: 1px solid rgba(255, 255, 255, 0.14);
+	}
+
+	.btn-store:hover {
+		background-color: rgba(255, 255, 255, 0.12);
+		border-color: rgba(255, 255, 255, 0.24);
+		transform: translateY(-1px);
+	}
+
+	.footer-bottom {
+		margin-top: 36px;
+		padding-top: 24px;
+		border-top: 1px solid var(--card-border);
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 16px;
+	}
+
+	.footer-brand {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		font-size: 0.875rem;
+		color: var(--text-muted);
+	}
+
+	.footer-brand img {
+		border-radius: 6px;
+	}
+
+	.footer-legal {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 24px;
+	}
+
+	.footer-legal a {
+		font-size: 0.875rem;
+		font-weight: 500;
+		color: var(--text-muted);
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+
+	.footer-legal a:hover {
+		color: var(--text-main);
+	}
+
+	@media (max-width: 860px) {
+		.cta-box {
+			flex-direction: column;
+			align-items: flex-start;
+			padding: 32px 24px;
+			gap: 24px;
+		}
+
+		.cta-actions {
+			width: 100%;
+			min-width: 0;
+		}
+	}
+
+	@media (max-width: 600px) {
+		.site-footer {
+			padding: 48px 0 28px;
+		}
+
+		.footer-bottom {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+
+		.footer-legal {
+			gap: 16px;
+		}
+	}
+</style>
